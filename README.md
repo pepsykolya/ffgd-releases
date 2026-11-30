@@ -7,7 +7,7 @@ This repository contains **release packages only**.
 - Updates: FFGD finds new versions here by itself (also mirrored in the FreeForGem releases), checks the signature and installs them. Nothing to configure.
 - Every package is signed; FFGD refuses a package without a valid signature.
 
-**Usage statistics.** Once a day each installation of FFG, FFGD and ffgd-rigd sends an encrypted, anonymous summary — product and version, OS, GPU/CPU models, which coins it mined for how long on which public pools (own and private nodes appear only as "own-node"), third-party miners used, for FFGD the number of rigs, farms and teams, and crash counts — to our server and the BitTorrent DHT. No wallets, worker names, keys or IP addresses are included. This is part of the license and cannot be turned off. Details: `STATS.md` in every release zip (and in the FreeForGem releases).
+**Usage statistics.** FFG and FFGD send anonymous usage statistics (no wallets, keys or IP addresses). See LICENSE in the release zip.
 
 Latest version: see **Releases** (test versions are marked *Pre-release*).
 
@@ -22,6 +22,6 @@ Latest version: see **Releases** (test versions are marked *Pre-release*).
 - Обновления: FFGD сам находит новые версии здесь (копия есть и в релизах FreeForGem), проверяет подпись и ставит их. Настраивать ничего не нужно.
 - Каждый пакет подписан; пакет без верной подписи FFGD не установит.
 
-**Статистика использования.** Раз в сутки каждая установка FFG, FFGD и ffgd-rigd отправляет зашифрованную анонимную сводку — продукт и версия, ОС, модели GPU/CPU, какие монеты сколько времени майнились на каких публичных пулах (свои и частные узлы — только как «own-node»), сторонние майнеры, для FFGD число ригов, ферм и команд, число сбоев — на наш сервер и в BitTorrent DHT. Кошельков, имён воркеров, ключей и IP-адресов в ней нет. Это часть лицензии, отключить нельзя. Подробно: `STATS.md` в zip каждого релиза (и в релизах FreeForGem).
+**Статистика использования.** FFG и FFGD отправляют анонимную статистику использования (без кошельков, ключей и IP-адресов). Подробности — в LICENSE в zip релиза.
 
 Новейшая версия — в **Releases** (тестовые версии помечены *Pre-release*).
