@@ -9,10 +9,10 @@ This repository contains **release packages only**.
 
 **Usage statistics.** FFG and FFGD send anonymous usage statistics (no wallets, keys or IP addresses). See LICENSE in the release zip.
 
-Latest version: **FFGD 0.4.10** (works with FreeForGem 1.8.19). See **Releases** (test versions are marked *Pre-release*).
+Latest version: **FFGD 0.4.11** (works with FreeForGem 1.8.20). See **Releases** (test versions are marked *Pre-release*).
 
-What is new in 0.4.10: change the miner and its version in a flight sheet, overclock profiles, third-party miner settings for a chosen rig, a quick start for a newcomer, the LLM module on a rig, the fee-free CPU miner add-on, access for AI agents with roles. The full list is on the [release page](https://github.com/pepsykolya/ffgd-releases/releases/tag/v0.4.10).
-Manual: [MANUAL.md](MANUAL.md). The miner: [FreeForGem v1.8.19](https://github.com/pepsykolya/FreeForGem/releases/tag/v1.8.19).
+What is new in 0.4.11: rigs without a video card shown as working (CPU hashrate, shares, charts), a CPU miner block and module versions in Miner settings, VELA in the coin lists, Telegram notices without the window (`ffgd-link watch`), the LLM module 0.2.91, clearer refusals for AI agents. The full list is on the [release page](https://github.com/pepsykolya/ffgd-releases/releases/tag/v0.4.11).
+Manual: [MANUAL.md](MANUAL.md). The miner: [FreeForGem v1.8.20](https://github.com/pepsykolya/FreeForGem/releases/tag/v1.8.20).
 
 ---
 
@@ -27,7 +27,7 @@ Manual: [MANUAL.md](MANUAL.md). The miner: [FreeForGem v1.8.19](https://github.c
 
 **Статистика использования.** FFG и FFGD отправляют анонимную статистику использования (без кошельков, ключей и IP-адресов). Подробности — в LICENSE в zip релиза.
 
-Новейшая версия — **FFGD 0.4.10** (работает с FreeForGem 1.8.19). Смотрите **Releases** (тестовые версии помечены *Pre-release*).
+Новейшая версия — **FFGD 0.4.11** (работает с FreeForGem 1.8.20). Смотрите **Releases** (тестовые версии помечены *Pre-release*).
 
-Что нового в 0.4.10: смена майнера и его версии в полётном листе, профили разгона, настройки стороннего майнера для выбранного рига, быстрый старт для новичка, модуль LLM на риге, CPU-майнер без комиссии как дополнение, доступ для ИИ-агентов с ролями. Полный список — на [странице релиза](https://github.com/pepsykolya/ffgd-releases/releases/tag/v0.4.10).
-Руководство: [MANUAL.ru.md](MANUAL.ru.md). Майнер: [FreeForGem v1.8.19](https://github.com/pepsykolya/FreeForGem/releases/tag/v1.8.19).
+Что нового в 0.4.11: риги без видеокарт показаны работающими (хешрейт процессора, шары, графики), блок CPU-майнера и версии модулей в «Настройках майнера», VELA в списках монет, уведомления в Telegram без окна (`ffgd-link watch`), модуль LLM 0.2.91, понятные отказы для ИИ-агентов. Полный список — на [странице релиза](https://github.com/pepsykolya/ffgd-releases/releases/tag/v0.4.11).
+Руководство: [MANUAL.ru.md](MANUAL.ru.md). Майнер: [FreeForGem v1.8.20](https://github.com/pepsykolya/FreeForGem/releases/tag/v1.8.20).
